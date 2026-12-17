@@ -1,0 +1,15 @@
+name: Keep Streamlit App Awake 24/7
+
+on:
+  schedule:
+    # Runs every 6 hours automatically
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping CivicBridge AI Live App
+        run: |
+          curl -I -s -L "ನಿಮ್ಮ_ಲೈವ್_STREAMLIT_URL_ಇಲ್ಲಿ_ಹಾಕಿ" | head -n 1
