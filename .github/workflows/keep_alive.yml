@@ -1,4 +1,4 @@
-name: Keep Streamlit App Awake 24/7
+name: Keep CivicBridge AI Awake 24/7
 
 on:
   schedule:
@@ -12,4 +12,4 @@ jobs:
     steps:
       - name: Ping CivicBridge AI Live App
         run: |
-          curl -I -s -L "ನಿಮ್ಮ_ಲೈವ್_STREAMLIT_URL_ಇಲ್ಲಿ_ಹಾಕಿ" | head -n 1
+          curl -I -s -L "https://civicbridge1010.streamlit.app/" | head -n 1
